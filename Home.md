@@ -1,10 +1,12 @@
 POST /students.json (not working unless logged in yet)
+
 payload: {
   "student": {
     "email": "bossy123@gmail.com",
     "password": "123456"
   }
 }
+
 response: {
   "id": 427928627,
   "first_name": null,
