@@ -1,4 +1,4 @@
-**POST /students.json (not working unless logged in yet)**
+**POST /students.json (not working unless logged in yet) - create new student**
 
 payload: {
   "student": {
@@ -16,7 +16,7 @@ response: {
   "email": "bossy123@gmail.com"
 }
 
-**POST /teachers.json (not working unless logged in yet)**
+**POST /teachers.json (not working unless logged in yet) - create new teacher**
 
 payload: {
   "teacher": {
@@ -72,7 +72,7 @@ response: {"success":true}
 
 response: {"success":true,"status":"unauthorized"}
 
-**POST   /courses/join.json (student only)**
+**POST   /courses/join.json (student only) - join a course**
 
 payload: {
   "course_code": "YJETJ"
@@ -86,7 +86,7 @@ response: {
   "name": "WebApp"
 }
 
-**POST   /courses.json (teacher only)**
+**POST   /courses.json (teacher only) - make new course**
 
 payload: {
   "name": "WebApp"
@@ -100,3 +100,5 @@ response: {
   "updated_at": "2017-03-26T08:24:34.084Z",
   "url": "http://localhost:3000/courses/WSEXC.json"
 }
+
+**GET   /courses.json (teacher/student) - if teacher, show courses created. if student, show courses joined.**
