@@ -109,3 +109,19 @@ response: [{"course_code":"YJETJ","name":"WebApp","teacher_id":173817883,"create
 
 response: {"course_code":"YJETJ","name":"WebApp","teacher_id":173817883,"created_at":"2017-03-25T19:43:52.027Z","updated_at":"2017-03-25T19:43:52.027Z","url":"http://localhost:3000/courses/YJETJ.json"}
 
+**GET   /courses/<course_code>/posts.json (teacher/student) - get all posts in course.**
+
+response: [{"id":15,"title":"Foo","content":"Bar","course_code":"YJETJ","author_id":977328755,"author_type":"Student","created_at":"2017-03-26T06:15:51.709Z","updated_at":"2017-03-26T06:15:51.709Z"},{"id":16,"title":"Foo","content":"Bar","course_code":"YJETJ","author_id":173817883,"author_type":"Teacher","created_at":"2017-03-26T06:24:24.621Z","updated_at":"2017-03-26T06:24:24.621Z"},{"id":17,"title":"Foo","content":"Bar","course_code":"YJETJ","author_id":173817883,"author_type":"Teacher","created_at":"2017-03-26T06:24:46.601Z","updated_at":"2017-03-26T06:24:46.601Z"}]
+
+**GET   /courses/<course_code>/posts/<post_id>.json (teacher/student) - get specific post in course.**
+
+response: {"id":1,"title":"hello","content":"world","course_code":"FZZLH","author_id":173817883,"author_type":"Teacher","created_at":"2017-03-25T21:01:05.400Z","updated_at":"2017-03-25T21:01:05.400Z"}
+
+**POST   /courses/<course_code>/posts.json (teacher/student) - make new post in course.**
+
+payload: {
+  "title": "Homework 1",
+  "content": "Write Hello World program."
+}
+
+response: {"id":18,"title":"Homework 1","content":"Write Hello World program.","course_code":"FZZLH","author_id":977328755,"author_type":"Student","created_at":"2017-03-26T08:42:19.319Z","updated_at":"2017-03-26T08:42:19.319Z"}
