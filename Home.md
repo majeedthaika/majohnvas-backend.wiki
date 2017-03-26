@@ -125,3 +125,20 @@ payload: {
 }
 
 response: {"id":18,"title":"Homework 1","content":"Write Hello World program.","course_code":"FZZLH","author_id":977328755,"author_type":"Student","created_at":"2017-03-26T08:42:19.319Z","updated_at":"2017-03-26T08:42:19.319Z"}
+
+**GET   /courses/<course_code>/posts/<post_id>/comments.json (teacher/student) - get all comments in post.**
+
+response: [{"id":4,"content":"Test2","post_id":2,"author":{"id":173817883,"first_name":"Kanat","last_name":"Tangwongsan","created_at":"2017-03-25T19:42:36.443Z","updated_at":"2017-03-25T19:42:36.443Z","email":"kanat@mahidol.edu"},"created_at":"2017-03-26T06:29:23.152Z","updated_at":"2017-03-26T06:29:23.152Z"},{"id":5,"content":"Test2","post_id":2,"author":{"id":173817883,"first_name":"Kanat","last_name":"Tangwongsan","created_at":"2017-03-25T19:42:36.443Z","updated_at":"2017-03-25T19:42:36.443Z","email":"kanat@mahidol.edu"},"created_at":"2017-03-26T07:21:53.584Z","updated_at":"2017-03-26T07:21:53.584Z"}]
+
+**GET   /courses/<course_code>/posts/<post_id>/comments/1.json (teacher/student) - get specific comment in post.**
+
+response: {"id":5,"content":"Test2","post_id":2,"author":{"id":173817883,"first_name":"Kanat","last_name":"Tangwongsan","created_at":"2017-03-25T19:42:36.443Z","updated_at":"2017-03-25T19:42:36.443Z","email":"kanat@mahidol.edu"},"created_at":"2017-03-26T07:21:53.584Z","updated_at":"2017-03-26T07:21:53.584Z"}
+
+**POST   /courses/<course_code>/posts.json (teacher/student) - make new post in course.**
+
+payload: {
+  "title": "Homework 1",
+  "content": "Write Hello World program."
+}
+
+response: {"id":18,"title":"Homework 1","content":"Write Hello World program.","course_code":"FZZLH","author_id":977328755,"author_type":"Student","created_at":"2017-03-26T08:42:19.319Z","updated_at":"2017-03-26T08:42:19.319Z"}
