@@ -102,3 +102,7 @@ response: {
 }
 
 **GET   /courses.json (teacher/student) - if teacher, show courses created. if student, show courses joined.**
+response: [{"course_code":"YJETJ","name":"WebApp","teacher_id":173817883,"created_at":"2017-03-25T19:43:52.027Z","updated_at":"2017-03-25T19:43:52.027Z","url":"http://localhost:3000/courses/YJETJ.json"},{"course_code":"FZZLH","name":"IntPro","teacher_id":439886304,"created_at":"2017-03-25T19:49:32.188Z","updated_at":"2017-03-25T19:49:32.188Z","url":"http://localhost:3000/courses/FZZLH.json"}]
+
+**GET   /courses/<course_code>.json (teacher/student) - get specific course details (if authorized - teacher who created the course or student who joined)**
+response: {"course_code":"YJETJ","name":"WebApp","teacher_id":173817883,"created_at":"2017-03-25T19:43:52.027Z","updated_at":"2017-03-25T19:43:52.027Z","url":"http://localhost:3000/courses/YJETJ.json"}
