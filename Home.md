@@ -134,11 +134,10 @@ response: [{"id":4,"content":"Test2","post_id":2,"author":{"id":173817883,"first
 
 response: {"id":5,"content":"Test2","post_id":2,"author":{"id":173817883,"first_name":"Kanat","last_name":"Tangwongsan","created_at":"2017-03-25T19:42:36.443Z","updated_at":"2017-03-25T19:42:36.443Z","email":"kanat@mahidol.edu"},"created_at":"2017-03-26T07:21:53.584Z","updated_at":"2017-03-26T07:21:53.584Z"}
 
-**POST   /courses/<course_code>/posts.json (teacher/student) - make new post in course.**
+**POST   /courses/<course_code>/posts/<post_id>/comments.json (teacher/student) - make new comment in post.**
 
-payload: {
-  "title": "Homework 1",
-  "content": "Write Hello World program."
+{
+  "content": "Test"
 }
 
-response: {"id":18,"title":"Homework 1","content":"Write Hello World program.","course_code":"FZZLH","author_id":977328755,"author_type":"Student","created_at":"2017-03-26T08:42:19.319Z","updated_at":"2017-03-26T08:42:19.319Z"}
+response: {"id":6,"content":"Test","post_id":2,"author":{"id":977328755,"first_name":"Majeed","last_name":"Thaika","created_at":"2017-03-25T19:42:36.593Z","updated_at":"2017-03-25T19:42:36.593Z","email":"mj@b.c"},"created_at":"2017-03-26T08:48:38.708Z","updated_at":"2017-03-26T08:48:38.708Z"}
