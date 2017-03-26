@@ -2,36 +2,40 @@
 
 payload: {
   "student": {
-    "email": "bossy123@gmail.com",
-    "password": "123456"
+    "email": "tw@gmail.com",
+    "password": "123456",
+    "first_name": "Tae Won",
+    "last_name": "Yeon"
   }
 }
 
 response: {
-  "id": 427928627,
-  "first_name": null,
-  "last_name": null,
-  "created_at": "2017-03-26T07:35:02.115Z",
-  "updated_at": "2017-03-26T07:35:02.125Z",
-  "email": "bossy123@gmail.com"
+  "id": 495878923,
+  "first_name": "Tae Won",
+  "last_name": "Yeon",
+  "created_at": "2017-03-26T09:17:31.130Z",
+  "updated_at": "2017-03-26T09:17:31.142Z",
+  "email": "tw@gmail.com"
 }
 
 **POST /teachers.json - create new teacher**
 
 payload: {
   "teacher": {
-    "email": "piti@gmail.com",
-    "password": "123456"
+    "email": "sakko@gmail.com",
+    "password": "123456",
+    "first_name": "Sakko",
+    "last_name": "Sama"
   }
 }
 
 response: {
-  "id": 121730573,
-  "first_name": null,
-  "last_name": null,
-  "created_at": "2017-03-26T08:15:03.897Z",
-  "updated_at": "2017-03-26T08:15:03.904Z",
-  "email": "piti@gmail.com"
+  "id": 260077122,
+  "first_name": "Sakko",
+  "last_name": "Sama",
+  "created_at": "2017-03-26T09:21:14.869Z",
+  "updated_at": "2017-03-26T09:21:14.876Z",
+  "email": "sakko@gmail.com"
 }
 
 **GET    /students/check_signed_in.json (student only)**
