@@ -136,7 +136,7 @@ response: {"id":5,"content":"Test2","post_id":2,"author":{"id":173817883,"first_
 
 **POST   /courses/<course_code>/posts/<post_id>/comments.json (teacher/student) - make new comment in post.**
 
-{
+payload: {
   "content": "Test"
 }
 
