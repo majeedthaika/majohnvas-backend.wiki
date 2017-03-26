@@ -1,4 +1,4 @@
-POST /students.json (not working unless logged in yet)
+**POST /students.json (not working unless logged in yet)**
 
 payload: {
   "student": {
@@ -16,13 +16,15 @@ response: {
   "email": "bossy123@gmail.com"
 }
 
-POST /teachers.json (not working unless logged in yet)
+**POST /teachers.json (not working unless logged in yet)**
+
 payload: {
   "teacher": {
     "email": "piti@gmail.com",
     "password": "123456"
   }
 }
+
 response: {
   "id": 121730573,
   "first_name": null,
@@ -32,7 +34,8 @@ response: {
   "email": "piti@gmail.com"
 }
 
-GET    /students/check_signed_in.json (student only)
+**GET    /students/check_signed_in.json (student only)**
+
 response: {"success":true}
 
 POST   /students/api_sign_in.json (student only)
@@ -42,17 +45,21 @@ POST   /students/api_sign_in.json (student only)
     "password": "123456"
   }
 }
-DELETE /students/api_sign_out.json (student only)
 
-GET    /teachers/check_signed_in.json (teacher only)
-POST   /teachers/api_sign_in.json (teacher only)
+**DELETE /students/api_sign_out.json (student only)**
+
+**GET    /teachers/check_signed_in.json (teacher only)**
+
+**POST   /teachers/api_sign_in.json (teacher only)**
+
 {
   "teacher": {
     "email": "kanat@mahidol.edu", 
     "password": "123456"
   }
 }
-DELETE /teachers/api_sign_out.json (teacher only)
+
+**DELETE /teachers/api_sign_out.json (teacher only)**
 
 
 
