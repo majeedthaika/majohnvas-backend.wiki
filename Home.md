@@ -1,4 +1,4 @@
-**POST /students.json (not working unless logged in yet) - create new student**
+**POST /students.json - create new student**
 
 payload: {
   "student": {
@@ -16,7 +16,7 @@ response: {
   "email": "bossy123@gmail.com"
 }
 
-**POST /teachers.json (not working unless logged in yet) - create new teacher**
+**POST /teachers.json - create new teacher**
 
 payload: {
   "teacher": {
